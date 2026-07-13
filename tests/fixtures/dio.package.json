@@ -1,0 +1,34 @@
+{
+  "name": "dio",
+  "latest": {
+    "version": "5.10.0",
+    "pubspec": {
+      "name": "dio",
+      "version": "5.10.0"
+    },
+    "archive_url": "https://pub.dev/packages/dio/versions/5.10.0.tar.gz",
+    "published": "2026-06-29T13:29:40.463061Z"
+  },
+  "versions": [
+    {
+      "version": "0.0.1",
+      "published": "2018-04-21T17:17:44.390253Z"
+    },
+    {
+      "version": "0.0.2",
+      "published": "2018-04-21T17:29:11.971345Z"
+    },
+    {
+      "version": "2.1.10",
+      "published": "2019-07-05T03:05:33.990320Z"
+    },
+    {
+      "version": "5.9.2",
+      "published": "2026-03-02T04:31:09.513457Z"
+    },
+    {
+      "version": "5.10.0",
+      "published": "2026-06-29T13:29:40.463061Z"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "score": {
+    "grantedPoints": 140,
+    "maxPoints": 160,
+    "likeCount": 42,
+    "downloadCount30Days": 37,
+    "tags": [
+      "sdk:flutter",
+      "platform:android",
+      "platform:ios"
+    ]
+  },
+  "scorecard": {
+    "packageName": "user_interaction_detector",
+    "packageVersion": "2.3.0",
+    "panaReport": {
+      "report": {
+        "sections": [
+          {
+            "id": "convention",
+            "title": "Follow Dart file conventions",
+            "grantedPoints": 30,
+            "maxPoints": 30,
+            "status": "passed",
+            "summary": "All conventions followed."
+          },
+          {
+            "id": "documentation",
+            "title": "Provide documentation",
+            "grantedPoints": 20,
+            "maxPoints": 20,
+            "status": "passed",
+            "summary": "All public members documented."
+          },
+          {
+            "id": "platform",
+            "title": "Support multiple platforms",
+            "grantedPoints": 20,
+            "maxPoints": 20,
+            "status": "passed",
+            "summary": "Supports 2 platforms."
+          },
+          {
+            "id": "analysis",
+            "title": "Pass static analysis",
+            "grantedPoints": 30,
+            "maxPoints": 40,
+            "status": "partial",
+            "summary": "Some analysis warnings found."
+          },
+          {
+            "id": "dependencies",
+            "title": "Support up-to-date dependencies",
+            "grantedPoints": 40,
+            "maxPoints": 50,
+            "status": "partial",
+            "summary": "One dependency has a newer version."
+          }
+        ]
+      }
+    },
+    "weeklyVersionDownloads": {
+      "totalWeeklyDownloads": [10, 9, 8, 10, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13],
+      "majorRangeWeeklyDownloads": [
+        {
+          "versionRange": ">=2.0.0-0 <3.0.0",
+          "counts": [10, 9, 8, 10, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13]
+        },
+        {
+          "versionRange": ">=1.0.0-0 <2.0.0",
+          "counts": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+        }
+      ],
+      "minorRangeWeeklyDownloads": [
+        {
+          "versionRange": ">=2.3.0-0 <2.4.0",
+          "counts": [10, 9, 8, 10, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "versionRange": ">=2.2.0-0 <2.3.0",
+          "counts": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13]
+        }
+      ],
+      "patchRangeWeeklyDownloads": [
+        {
+          "versionRange": ">=2.3.0-0 <2.3.1",
+          "counts": [10, 9, 8, 10, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        {
+          "versionRange": ">=2.2.0-0 <2.2.1",
+          "counts": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13]
+        }
+      ],
+      "newestDate": "2026-07-11T00:00:00.000Z"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "packages": [
+    "dio",
+    "riverpod",
+    "provider",
+    "http",
+    "flutter_bloc",
+    "get",
+    "shared_preferences",
+    "dart_exceptor",
+    "user_interaction_detector",
+    "path"
+  ]
+}

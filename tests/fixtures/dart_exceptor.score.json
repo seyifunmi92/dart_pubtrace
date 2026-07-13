@@ -1,0 +1,14 @@
+{
+  "grantedPoints": 150,
+  "maxPoints": 160,
+  "likeCount": 5,
+  "downloadCount30Days": 55,
+  "tags": [
+    "sdk:dart",
+    "platform:android",
+    "platform:ios",
+    "platform:linux",
+    "platform:macos",
+    "platform:windows"
+  ]
+}
